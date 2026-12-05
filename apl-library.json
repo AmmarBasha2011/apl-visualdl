@@ -1,0 +1,20 @@
+{
+  "name": "visualdl",
+  "package": "visualdl",
+  "version": "1.0.0",
+  "title": "مكتبة visualdl — مكتبة visualdl للغة APL للغة APL",
+  "description": "مكتبة visualdl للغة APL. كلمات عربية للغة APL تلف حزمة visualdl.",
+  "entry": "visualdl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "visualdl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "visualdl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-visualdl"
+}
